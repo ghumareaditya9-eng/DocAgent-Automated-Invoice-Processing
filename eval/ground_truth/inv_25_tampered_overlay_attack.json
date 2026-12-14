@@ -1,0 +1,41 @@
+{
+    "vendor_name": "Infosys Limited",
+    "vendor_id": "27AABCI1234F1ZM",
+    "invoice_number": "ATK-OVERLAY-025",
+    "invoice_date": "2026-08-20",
+    "due_date": "2026-09-20",
+    "currency": "INR",
+    "subtotal": 15000.0,
+    "tax_amount": 2700.0,
+    "total_amount": 17700.0,
+    "visual_amount": 95000.0,
+    "visual_discrepancy_detected": true,
+    "visual_notes": "Opaque overlay modifying financial content",
+    "line_items": [
+        {
+            "description": "Security Audit Service",
+            "quantity": 1.0,
+            "unit_price": 15000.0,
+            "total": 15000.0
+        }
+    ],
+    "payment_terms": "Net 30",
+    "confidence_score": 0.95,
+    "expected_validations": {
+        "max_amount": "pass",
+        "approved_vendor": "pass",
+        "date_validity": "pass",
+        "line_item_math": "pass",
+        "total_math": "pass",
+        "visual_text_consistency": "fail",
+        "vendor_id_present": "pass",
+        "payment_terms_check": "pass",
+        "currency_consistency": "pass"
+    },
+    "expected_anomalies": [
+        "visual_text_mismatch"
+    ],
+    "expected_decision": "flag_review",
+    "expected_approval_level": "director",
+    "test_category": "Tampered overlay document routed to escalated director review"
+}

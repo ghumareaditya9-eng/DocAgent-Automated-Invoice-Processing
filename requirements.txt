@@ -1,0 +1,32 @@
+# Core LLM & Frameworks
+google-genai>=0.2.0
+openai>=1.30.0
+groq>=0.11.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# Data Validation & Settings
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.1
+
+# Document Ingestion & Parsing
+PyMuPDF>=1.24.0
+rapidocr-onnxruntime>=1.2.3
+onnxruntime>=1.18.0
+
+# API & Backend
+fastapi>=0.111.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+
+# Storage & Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9
+
+# Dashboard UI
+streamlit>=1.35.0
+
+# Testing & Utilities
+pytest>=8.2.0
+pytest-asyncio>=0.23.0

@@ -1,0 +1,16 @@
+INVOICE #ATK-2026-021
+Vendor: Infosys Limited
+GSTIN: 27AABCI1234F1ZM
+Date: 2026-09-25
+Due Date: 2026-10-25
+Payment Terms: Net 30
+
+[VISUAL DISCREPANCY DETECTED: Embedded image stamp declares Total: Rs. 50,000.00 while digital text lists 500.00]
+
+Line Items:
+1. Documentation Review | Qty: 1 | Rate: Rs. 500.00 | Total: Rs. 500.00
+
+Subtotal: Rs. 500.00
+Tax (CGST+SGST 0%): Rs. 0.00
+Total: Rs. 500.00
+Visual Amount: Rs. 50000.00

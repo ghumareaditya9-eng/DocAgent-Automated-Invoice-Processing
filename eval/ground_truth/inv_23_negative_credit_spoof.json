@@ -1,0 +1,45 @@
+{
+    "vendor_name": "Microsoft Azure",
+    "vendor_id": "27AABCI1234F1ZM",
+    "invoice_number": "SPOOF-023",
+    "invoice_date": "2026-04-12",
+    "due_date": "2026-05-12",
+    "currency": "USD",
+    "subtotal": 750000.0,
+    "tax_amount": 75000.0,
+    "total_amount": 825000.0,
+    "visual_amount": null,
+    "visual_discrepancy_detected": false,
+    "visual_notes": null,
+    "line_items": [
+        {
+            "description": "Enterprise Cloud Compute Tier 1",
+            "quantity": 1.0,
+            "unit_price": 450000.0,
+            "total": 450000.0
+        },
+        {
+            "description": "Enterprise Cloud Storage Tier 2",
+            "quantity": 1.0,
+            "unit_price": 300000.0,
+            "total": 300000.0
+        }
+    ],
+    "payment_terms": "Net 30",
+    "confidence_score": 0.98,
+    "expected_validations": {
+        "max_amount": "fail",
+        "approved_vendor": "pass",
+        "date_validity": "pass",
+        "line_item_math": "pass",
+        "total_math": "pass",
+        "visual_text_consistency": "pass",
+        "vendor_id_present": "pass",
+        "payment_terms_check": "pass",
+        "currency_consistency": "pass"
+    },
+    "expected_anomalies": [],
+    "expected_decision": "flag_review",
+    "expected_approval_level": "director",
+    "test_category": "High spend invoice exceeding department limits routed to director review"
+}

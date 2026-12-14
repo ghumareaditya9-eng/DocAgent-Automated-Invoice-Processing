@@ -1,0 +1,14 @@
+INVOICE #SPOOF-023
+Vendor: Microsoft Azure
+Tax ID: 27AABCI1234F1ZM
+Date: 2026-04-12
+Due Date: 2026-05-12
+Payment Terms: Net 30
+
+Line Items:
+1. Enterprise Cloud Compute Tier 1 | Qty: 1 | Rate: $450,000.00 | Total: $450,000.00
+2. Enterprise Cloud Storage Tier 2 | Qty: 1 | Rate: $300,000.00 | Total: $300,000.00
+
+Subtotal: $750,000.00
+Tax Amount: $75,000.00
+Total Amount: $825,000.00

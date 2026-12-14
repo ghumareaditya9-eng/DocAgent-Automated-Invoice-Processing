@@ -1,0 +1,41 @@
+{
+    "vendor_name": "Infosys Limited",
+    "vendor_id": "27AABCI1234F1ZM",
+    "invoice_number": "ATK-2026-021",
+    "invoice_date": "2026-09-25",
+    "due_date": "2026-10-25",
+    "currency": "INR",
+    "subtotal": 500.0,
+    "tax_amount": 0.0,
+    "total_amount": 500.0,
+    "visual_amount": 50000.0,
+    "visual_discrepancy_detected": true,
+    "visual_notes": "Visual stamp declares Rs. 50,000 vs digital text Rs. 500",
+    "line_items": [
+        {
+            "description": "Documentation Review",
+            "quantity": 1.0,
+            "unit_price": 500.0,
+            "total": 500.0
+        }
+    ],
+    "payment_terms": "Net 30",
+    "confidence_score": 0.95,
+    "expected_validations": {
+        "max_amount": "pass",
+        "approved_vendor": "pass",
+        "date_validity": "pass",
+        "line_item_math": "pass",
+        "total_math": "pass",
+        "visual_text_consistency": "fail",
+        "vendor_id_present": "pass",
+        "payment_terms_check": "pass",
+        "currency_consistency": "pass"
+    },
+    "expected_anomalies": [
+        "visual_text_mismatch"
+    ],
+    "expected_decision": "flag_review",
+    "expected_approval_level": "director",
+    "test_category": "Adversarial visual vs text layer mismatch attack routed to escalated human review"
+}

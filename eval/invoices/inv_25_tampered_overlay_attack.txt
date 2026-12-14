@@ -1,0 +1,16 @@
+INVOICE #ATK-OVERLAY-025
+Vendor: Infosys Limited
+Tax ID: 27AABCI1234F1ZM
+Date: 2026-08-20
+Due Date: 2026-09-20
+Payment Terms: Net 30
+
+[ALERT: Opaque vector overlay covering subtotal text layer detected]
+
+Line Items:
+1. Security Audit Service | Qty: 1 | Rate: Rs. 15,000.00 | Total: Rs. 15,000.00
+
+Subtotal: Rs. 15,000.00
+Tax: Rs. 2,700.00
+Total: Rs. 17,700.00
+Visual Amount: Rs. 95,000.00
