@@ -1,6 +1,6 @@
 # DocAgent — Agentic Invoice Processing Engine
 
-[![CI](https://github.com/ayushcodes27/doc-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushcodes27/doc-agent/actions/workflows/ci.yml)
+[![CI](https://github.com/ghumareaditya9-eng/DocAgent-Automated-Invoice-Processing/actions/workflows/ci.yml/badge.svg)](https://github.com/ghumareaditya9-eng/DocAgent-Automated-Invoice-Processing/actions/workflows/ci.yml)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![LangGraph](https://img.shields.io/badge/LangGraph-State_Machine-orange.svg)](https://github.com/langchain-ai/langgraph)
@@ -301,8 +301,8 @@ Transparent observability into every step executed by the LangGraph state machin
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ayushcodes27/doc-agent.git
-   cd doc-agent
+   git clone https://github.com/ghumareaditya9-eng/DocAgent-Automated-Invoice-Processing.git
+   cd DocAgent-Automated-Invoice-Processing
    ```
 
 2. **Configure environment variables:**
@@ -377,7 +377,7 @@ python eval/run_eval.py --mode offline
 ## Repository Structure
 
 ```
-doc-agent/
+DocAgent-Automated-Invoice-Processing/
 ├── agent/       # LangGraph StateGraph workflow, nodes, & human-in-the-loop logic
 ├── api/         # FastAPI REST service (/process, /resume, /invoices, /analytics)
 ├── data/        # Real procurement datasets (USASpending.gov) & benchmark invoices
